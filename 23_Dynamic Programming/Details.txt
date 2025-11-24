@@ -1,0 +1,73 @@
+What is Dynamic Programming?
+-A method for solving complex problems by breaking down into a collection of 
+simpler subproblems, solving each of those subproblems just once and storing their solutions.
+
+
+Eg: MergeSort 
+[10,24,73,76]
+mergeSort([10,24,76,73])
+
+
+Step 1:
+mergeSort[10,24] 
+mergeSort([10])
+mergeSort([24])
+
+Step 2:
+mergeSort[76,73]
+mergeSort([76])
+mergeSort([73])
+Finally it will become [73,76]
+
+and merge it [10,24,73,76]
+
+
+What is an optimal substructure?
+-A problem is said to have optimal substructure if an optimal solution can be 
+constructed from optimal solutions of its subproblems.
+
+     (A)
+    /   \
+   2     3
+  /       \
+(B)---1---(C)
+  \       /
+   4     5
+    \   /
+     (D)
+
+Your steps (cleaned up + comments)
+Step 1: From A you can move to B or C. ✅
+Step 2 (A → B branch):
+For shortest(B→D) we compare:
+direct B → D = 4
+or B → C → D = 1 + 5 = 6
+
+So shortest(B→D) = min(4, 6) = 4. ✅
+
+Therefore A → B → D = distance(A→B) + shortest(B→D) = 2 + 4 = 6. ✅
+(Small wording note: we compute shortest(B→D) first; only after that we “take” the best option — i.e., we don’t assume B→D is the best until we check the alternatives.)
+
+Step 3 (A → C branch):
+For shortest(C→D) we compare:
+direct C → D = 5
+or C → B → D = 1 + 4 = 5
+
+So shortest(C→D) = min(5, 5) = 5 (both equal). ✅
+Therefore A → C → D = distance(A→C) + shortest(C→D) = 3 + 5 = 8. ✅
+
+Step 4 (final choice):
+shortest(A→D) = min( A→B→D (=6), A→C→D (=8) ) = 6. ✅
+So the shortest path is A → B → D with total distance 6 km.
+
+Where the optimization actually happens
+At each min(...) decision:
+when finding shortest(B→D) you did min(4, 1+5) → chose 4,
+when finding shortest(C→D) you did min(5, 1+4) → chose 5 (tie),
+finally at shortest(A→D) you did min(2+4, 3+5) → chose 6.
+
+That min is the optimization step — picking the best (shortest) among alternatives. Because each subproblem (shortest(B→D), shortest(C→D)) is solved optimally, we can safely combine them — that’s optimal substructure.
+
+Final confirmation
+Your reasoning is correct and your numeric calculations are correct. ✅
+Final answer: Shortest path A → B → D = 6 km.

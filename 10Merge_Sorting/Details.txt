@@ -1,0 +1,30 @@
+Merge Sort:
+- It's a combination of two things - merging and sorting!
+- Exploits the fact that arrays of 0 or 1 elements are always sorted.
+- Works by decomposing an array into smaller arrays of 0 or 1 elements, then building up a newly sorted array.
+
+
+
+[8,3,5,4,7,6,1,2]
+
+Step 1: Split into 2 arrays 
+[8,3,5,4] [7,6,1,2]
+
+Step 2: Then also divide this array 
+[8,3] [5,4] [7,6] [1,2]
+
+Step 3: Then also split the array 
+[8] [3] [5] [4] [7] [6] [1] [2]
+
+Step 4: Then compare the first two 
+[8] [3] -> [3,8]
+[5] [4] -> [4,5]
+[7] [6] -> [6,7]
+[1] [2] -> [1,2]
+
+Step 5: then compare the next two set of arrays 
+[3,8] [4,5] -> [3,4,5,8]
+[6,7] [1,2] -> [1,2,6,7]
+
+Step 6:
+[1,2,3,4,5,6,7,8]

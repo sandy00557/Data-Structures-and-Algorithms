@@ -1,0 +1,148 @@
+Consider we have a tree which is not sorted or trinary tree or whatever. How to handle it?
+-We need to traverse through each node in the tree. 
+- In Linear Search, There is only one way of direction so there is only one approach.
+- In Trees , We can approach in many ways.
+
+Traversing a tree can be of two ways:
+-Breadth-first Search.
+-Depth-first Search.
+
+
+
+Breadth First Search:
+     ->  10
+        /  \
+      ->6  ->15
+      / \     \
+    ->3  ->8   ->20
+[10,6,15,3,8,20]
+
+
+Depth First Search has different types:
+InOrder:
+[3,6,8,10,15,20]
+
+PreOrder:
+[10,6,3,8,15,20]
+
+PostOrder:
+[3,8,6,10,15,20]
+
+When to use BFS , DFSPreOrder, DFSPostOrder, DFSInOrder?
+Scenario 1: If the tree has more wider branches(1,2,4,8,16...) then it is recommended to use Depth First Search.
+Reason: In breadth first search we will store in the queue and it will store the whole queue fully which will cause Space Complexity issues eventhough at last it will be empty.
+
+Scenario 2: If the tree is a very long tree depth then use breadth first search instead of depth first search. 
+        1
+         \
+          2
+           \
+            3
+             \
+              4
+               \
+                5
+This tree has depth = 5 and breadth = 1.🚀 DFS behavior here:
+
+DFS will go down the entire branch recursively:
+Call stack:
+dfs(1)
+ → dfs(2)
+   → dfs(3)
+     → dfs(4)
+       → dfs(5)
+
+
+So if the tree is very deep, say depth = 10000,
+the recursion stack will have 10000 frames → which can cause Stack Overflow.
+
+🧭 BFS behavior here:
+BFS uses a queue and visits level by level.
+At each point in this skewed tree, the queue will hold only one node:
+Queue: [1] → [2] → [3] → [4] → [5]
+
+
+✅ So memory usage is constant (O(1)) here.
+No recursion stack → no stack overflow.
+
+🧩 Therefore:
+If your tree is very deep, DFS (recursive version) may crash due to deep recursion.
+BFS avoids that issue by using a queue instead of recursion.
+
+
+
+When to use Depth First Search and which versions?
+🌳 Imagine: You’re building a folder explorer like Windows File Explorer
+Each folder can contain files and subfolders — that’s basically a Tree Structure!
+Example tree:
+📁 Root
+ ├── 📁 Documents
+ │     ├── 📄 Resume.docx
+ │     └── 📄 Notes.txt
+ └── 📁 Pictures
+       └── 📄 photo.png
+Now, you can traverse (explore) this folder tree in different DFS orders —
+Preorder, Inorder, and Postorder — depending on your goal.
+
+Let’s see real use cases 👇
+🧩 1️⃣ Preorder (Root → Left → Right)
+💡 Real Use Case: “Display folder structure (root first)”
+
+When your goal is to show the folders in order they appear from top to bottom,
+you want to visit the folder first, then explore its contents.
+
+🧠 Common Explanation:
+You first visit the folder itself, then look inside it.
+
+🔹 Output:
+📂 Root
+📂 Documents
+📂 Resume.docx
+📂 Notes.txt
+📂 Pictures
+📂 photo.png
+
+
+✅ Why Preorder?
+Because you print the main folder first, then its contents.
+Used when you want to copy, print, or serialize tree structure.
+
+
+🧩 2️⃣ Inorder (Left → Root → Right)
+💡 Real Use Case: “Binary Search Tree (BST) sorted data”
+Suppose you have a contacts list stored in a Binary Search Tree
+where left = smaller names, right = larger names.
+
+Example:
+        John
+       /    \
+    Alice   Zara
+
+🧠 Common Explanation:
+You go to the left side first (smaller), then the current (root),
+then the right side (larger) → gives sorted order.
+O/P:
+Alice
+John
+Zara
+✅ Why Inorder?
+For BST, it gives sorted data automatically.
+Example use: printing sorted employee names or product prices.
+
+🧩 3️⃣ Postorder (Left → Right → Root)
+💡 Real Use Case: “Deleting a folder”
+When you delete a folder,
+you must delete all files inside it first, then the folder itself.
+
+🧠 Common Explanation:
+Handle the children first, then the parent.
+O/P:
+🗑️ Deleting: Resume.docx
+🗑️ Deleting: Notes.txt
+🗑️ Deleting: Documents
+🗑️ Deleting: photo.png
+🗑️ Deleting: Pictures
+🗑️ Deleting: Root
+✅ Why Postorder?
+Because you must delete inner content first before parent.
+Used in: cleanup operations, deleting directories, evaluating expression trees, freeing memory.

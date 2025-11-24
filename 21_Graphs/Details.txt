@@ -1,0 +1,56 @@
+What are graphs?
+A graph data structure consists of a finite(and possibly mutable) set of vertices or nodes or points,
+together with a set of unordered pairs of these vertices for an undirected graph or a set of 
+
+-Graph is a collection of nodes and a connection between those nodes.
+
+-Facebook friends are connected through graphs.Google Maps, Netflix everything are working through graphs structure.
+
+
+Graph Terms:
+-Vertex -> a node.
+-Edge -> connection between nodes.
+-Weighted/UnWeighted-> values assigned to distances between vertices.
+-Directed/undirected-> directions assigned to distanced between vertices.
+
+
+Difference between directed and undirected graph:
+For Eg:
+Facebook- UnDirected graph (If i request to a person and he accepts we both can see each other content that is two way connection)
+Instagram- Directed graph (If I reqest to a person and he accepts I can only see his content but he can't. For that he need to follow me.)
+
+
+Difference between weighted and unweighted graph.
+Weighted graph - If the edges of each node/vertex hold some values it is called as weighted graph.
+UnWeighted graph - If the edges of each node/vertex does not hold values it is called as weighted graph.
+
+How you will find the connection:
+Two ways:
+
+1)Adjacency Matrix:
+    A   B   C   D   E   F 
+A   0   1   0   0   0   1 
+From here we can find that A is linked to B and A is linked to F. 
+So it can be F->A->B and any shapes possible.
+
+2)Adjacency List:
+{A:["B","F"]}
+
+->5->0->1->2->3->4->
+For 0[[1,5],1[0,2],2[1,3],3[2,4],4[3,5],5[4,0]]
+
+
+
+Difference between Adjacency List adn Adjacency Matrix.
+Diff 1:
+Adjacency List : Can take up less space (in sparse graphs).
+Adjacency Matrix: Takes up more space(in space graphs).
+
+Diff 2:
+Adjacency List:Faster to iterate over all edges.
+Adjacency Matrix:Slower to iterate over all edges.
+
+Diff 3:
+Adjacency List: Can be slower to lookup specific edge.
+Adjacency Matrix: Faster to lookup specific edge.
+

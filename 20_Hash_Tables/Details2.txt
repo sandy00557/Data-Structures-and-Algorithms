@@ -1,0 +1,27 @@
+Even if we have a great hashing function there will be some collisions happening,collisions are inevitable.
+
+There are many strategies for dealing with collisions, but we'll focus on two:
+1)Seperate Chaining.
+2)Linear Probing.
+
+
+Seperate Chaining:
+-With seperate chaining, at each index in our array we store values 
+using a more sophisticated data structure.(e.g: an array or linked list)
+-This allows us to store multiple key value pairs at the same index.
+Eg:array length 10
+darkblue -----> 4
+salmon -------> 4
+4->[["darkblue","#afdke"],["salmon","#ff69b4"]]
+
+
+Linear Probing:
+-With linear probing, when we find a collision, we search through the array to find the next empty slot.
+-Unlike with seperate chaining, this allows us to store a singly key-value at each index.
+Eg: array length 10
+darkblue->4
+salmon -> 4
+tomato->4
+everything 4 so store darkblue in 4, salmon in the next free space that is 5, and tomato with the next free space that is 7
+
+

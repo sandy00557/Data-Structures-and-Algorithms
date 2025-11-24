@@ -1,0 +1,74 @@
+What is doubly linked list?
+Almost identiacl to singly linked lists, expect every node has another pointer, to the previosu node.
+
+In singly linked list, we dont have previous.
+
+In doubly linked list, we have previous which is an extra advantage.
+
+For Eg: what if we want pop at the last 
+In singly linked list:
+57  -> 61 -> 54 
+head         tail 
+
+I want to remove 54 
+I will remove 54 but I want to make 61 as tail. For that I need to traverse from first and make 61 as taiil.
+
+
+in doubly linked list:
+I will remove 54 like before. But I will just take the prev of 61 and make it as tail. Which will be more efficient
+
+
+
+
+
+✅ Singly Linked List (SLL)
+Example list:
+HEAD → [57] → [61] → [54] → null
+TAIL → [54]
+
+
+You want to pop the last node (54):
+You cannot directly access the previous node ([61]) because each node only knows its .next.
+To update the tail, you must traverse from the head until you reach the second-last node.
+
+Then set:
+tail = secondLastNode;   // tail = [61]
+tail.next = null;         // disconnect the old tail
+
+Time complexity: O(n) because of the traversal.
+✅ Doubly Linked List (DLL)
+Example list (with .prev pointers):
+HEAD → [57] ↔ [61] ↔ [54] ← TAIL
+
+Each node has a .prev pointer.
+To pop [54], you can directly access:
+tail = tail.prev;  // tail = [61]
+tail.next = null;
+
+No traversal needed.
+Time complexity: O(1).
+
+
+Disadvantaes of Singly Linked List:
+It has more flexibility so it will take more memory 
+Memory memory === More flexibility. It's almost always a tradeoff!
+
+
+
+Comparing Singly Linked List and Doubly Linked List 
+1)Big O of Doubly Linked Lists 
+-Insertion -> O(1)
+-Removal -> O(1)
+-Searching -> O(N)
+-Access - O(N)
+-Technically searching is O(N/2), but that's still O(N)
+
+2)Big O Complexity of Singly Linked Lists 
+-Insertion -> O(1)
+-Removal->O(1) or O(N)
+-Searcing ->O(N)
+- Access ->O(N)
+
+Points to be remembered:
+-Doubly Linked Lists are better than Singly Linked List for finding Nodes and can be done in half the time.
+-However Doubly Linked Lists take up more memory considering the extra pointer.

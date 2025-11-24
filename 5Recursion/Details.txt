@@ -1,0 +1,15 @@
+What is recursion?
+-A process(a function) that calls itself.
+
+The call stack - 
+Any time a functin is invoked it is placed(pushed) on the top of the stack.
+
+When javascript sees the return keyowrd or when the function ends, the compiler will remove pop.
+
+
+How recursive functions work?
+Invoke the same function with different input until you reach your base case.
+
+What is BaseCase?
+the condition when the recursion ends.
+

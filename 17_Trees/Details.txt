@@ -1,0 +1,140 @@
+What is a tree?
+A data structure that consists of nodes in a parent/child relationship.
+
+Lists are linear and Trees are non linear.
+
+Tree Rules:
+-If points to the siblings then not a tree.
+-If children points to the parent then not a tree.
+-In a tree a parent can point to a children.
+
+
+Root- the top node in a tree
+Child - A node direclty connected to another node when moving away from the root.
+Parent- A converse notion of a child.
+Siblings- A group of nodes with the same parent.
+Leaf- A node with no children.
+Edge- The connection between one node and another.
+
+
+Usecases:
+HTML DOM 
+Network Routing 
+Abstract Syntax tree.
+Artificial Intelligence.(for eg: if we play an xo game we can make the ai more better with the trees concept. If there are only two columns left then user can only fill on any of these. So using tree you can set the ai)
+Folders in Operating Systems.
+Computer File Systems.
+
+
+Rules of Binary tree:
+-Each node can have at most two children.
+
+Binary Search Trees are often used to store data that can be compared that is sortable.
+
+Every number lesser than the node are located at the left. Great than are located at the right.
+For Eg: if 10 is the root. Then 6 comes at the left side of the tree. 15 comes at the right side of the tree.
+For Eg: If 3 is the root and 4 is at the left and 6 is at the right. Then it is not a BST because left of the tree has 4 which is greater than 3.
+
+
+
+Invalid BSTs:
+1️⃣ Left child > Parent (violates BST rule)
+    10
+   /  \
+ 12    15
+🧠 Why invalid:
+Left child 12 is greater than its parent 10.
+Left side must always contain smaller values.
+✅ Correct version:
+
+    10
+   /  \
+  5   15
+
+
+
+2️⃣ Right child < Parent (violates BST rule)
+    10
+   /  \
+  5    8
+🧠 Why invalid:
+Right child 8 is less than its parent 10.
+Right side must contain only greater values.
+✅ Correct version:
+    10
+   /  \
+  5    12
+
+
+3️⃣ Violation at deeper levels (subtree rule broken)
+This is the most common tricky mistake.
+      10
+     /  \
+    5    15
+       /
+      6 [5,10,25,6 not correctly sorted
+      ]
+🧠 Why invalid:
+Node 6 is in the right subtree of 10,
+but 6 < 10 — so it shouldn’t be there.
+
+✅ Correct version:
+      10
+     /  \
+    5    15
+   / \
+  2   6 [2,5,6,10,15]
+Even though 6 is less than 15, it violates the ancestor’s rule (6 < 10 but is on the right side of 10).
+
+
+
+4️⃣ Duplicate values
+    10
+   /  \
+  5   10
+🧠 Why invalid:
+BSTs don’t allow duplicates (unless specifically modified to handle them).
+Each value must be unique.
+
+✅ If duplicates are allowed (variant rule):
+You must decide:
+Either all duplicates go to the right,
+Or all duplicates go to the left,
+But you must apply that consistently.
+
+5️⃣ Not a binary tree (more than two children)
+     10
+   / | \
+  5  8  12
+Correct:
+     10
+    /  \
+   5    12
+     \
+      8 [5,8,10,12]
+
+
+6️⃣ Incorrect ordering in Inorder Traversal
+The inorder traversal (Left → Root → Right) of a valid BST
+must always give a strictly increasing sorted sequence.
+For example:
+✅ Valid BST:
+    8
+   / \
+  3  10
+ / \   \
+1  6    14
+
+
+Inorder = [1, 3, 6, 8, 10, 14] ✅ Sorted
+❌ Invalid BST (say 6 and 10 swapped):
+    8
+   / \
+  3  6
+ / \   \
+1 10   14
+Inorder = [1, 3, 10, 8, 6, 14] ❌ Not sorted → Invalid BST
+
+
+
+

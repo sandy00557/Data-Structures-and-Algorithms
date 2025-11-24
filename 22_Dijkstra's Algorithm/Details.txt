@@ -1,0 +1,18 @@
+Dijkstra's Algorithm:
+-One of the most famous and widely used algorithms around!
+
+-Find the shortest path between two vertices on a graph.
+
+-If we have a large interconnected graph. We need to find the shortest distance between A and B.
+What's the fastest way to get from point A to point B? Dijkstra's algorithms solves this problem
+
+
+UseCases of Dijkstra's Algorithm:
+-GPS - finding fastest route.
+-Network Routing - finds open shortest path for data.
+-Biology- used to model the spread of viruses among humans.
+-Airline tickets - find cheapest route to your destination.
+
+
+!!Dijkstra's Algorithm is mostly useful only in weighted graphs.
+

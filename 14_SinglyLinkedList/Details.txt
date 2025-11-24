@@ -1,0 +1,27 @@
+What is a linked list?
+It stores whatever sort of data you want like strings, numbers or anything and it is ordered.
+It's a list of data, just like an array.
+
+
+-A linked list is a data structure that contains a head,tail and length property.
+-Linked Lists consist of nodes, and each node has a value and a pointer to another node or null.
+-Linked Lists consists a bunch of elements with no indices(indexes) pointing to the next element.
+-Each element is a node.
+
+
+
+Head       Length=4     Tail 
+ 4-next->6-next->8-next->2->null
+
+
+
+Comparisons with Arrays:
+Lists:
+-Do not have indexes!
+-Connected via nodes with a next pointer.
+-Random access is not connected 
+
+Arrays:
+-Indexed in order!
+-Insertion and deletion can be expensive.
+-Can quickly be accessed at a specific index.

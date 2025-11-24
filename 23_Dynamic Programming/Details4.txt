@@ -1,0 +1,23 @@
+function fib(n,memo={}){
+    if(memo[n]!==undefined) return memo[n];
+    if(n<=2) return 1;
+    const res=fib(n-1,memo)+fib(n-2,memo);
+    memo[n]=res;
+    return res;
+}
+
+
+
+here we've been working top-down approach.
+That is we start from fib(7) then fib(6) then fib(5) and goes on till1.
+
+But there is another way : Bottom-up approach.
+
+
+Tabulation:
+-Storing the result of a previous result in a "table" (usually an array)
+-Usually done using iteration.
+-Better space complexity can be achieved using tabulation.
+
+Flow: We usually start with the smallest sub problem and store the results in some sort of table, hence the term tabulation, usually an array.
+

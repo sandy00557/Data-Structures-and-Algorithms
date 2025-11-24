@@ -1,0 +1,81 @@
+Heaps are another categories of trees.
+
+
+What is a binary heap?
+-Very similar to binary search tree, but with some different rules.
+-In a MaxBinaryHeap, parent nodes are always larger than child nodes.
+-In a MinBinaryHeap, parent nodes are always smaller than child nodes.
+
+
+
+MAX BINARY HEAP:
+-Each parent has at most two child nodes.
+-Value of each parent node is always greater than its child nodes.
+-In a max Binary heap the parent is greater than the children, but there are no guarantees between sibling nodes.
+-A binary heap is as compact as possible. All the children of each node are as full as they can be and left children are filled out first.
+
+          55
+         /  \
+       39    41
+      / \    / \
+     12 33  18  27
+It is valid MaxBinaryHeap
+
+Complete Binary Tree:
+Every level is completely filled, except possibly the last.
+Nodes in the last level are filled from left to right.
+
+Heap Property (Max-Heap Rule):
+Each parent node must be greater than or equal to both of its children.
+
+Step 2: Check completeness
+Level 1: 55
+Level 2: 39, 41
+Level 3: 12, 33, 18, 27
+✅ The tree is completely filled from left to right →
+Complete Binary Tree ✔️
+
+
+MIN BINARY HEAP:
+A Min Binary Heap is the opposite of a Max Heap.
+
+✅ Rules:
+It must be a complete binary tree (filled left to right).
+Every parent’s value ≤ its children’s values (smallest element always on top).
+
+🧩 Example Structure
+Let’s take this Min Heap tree:
+          10
+         /  \
+       15    20
+      / \    / \
+    17  25  30  40
+
+🧠 Step 1: Check completeness
+Levels:
+Level 1 → 10
+Level 2 → 15, 20
+Level 3 → 17, 25, 30, 40
+
+
+✅ The tree is fully filled from left to right.
+→ Complete Binary Tree ✔️
+
+🧠 Step 2: Check Heap Property (Parent ≤ Children)
+Parent	Left Child	Right Child	Valid?
+10	15	20	✅ 10 < 15 and 10 < 20
+15	17	25	✅ 15 < 17 and 15 < 25
+20	30	40	✅ 20 < 30 and 20 < 40
+17, 25, 30, 40	—	—	✅ Leaf nodes
+
+✅ All parents are smaller than their children.
+
+✅ Final Verdict:
+Yes — this is a valid Min Binary Heap.
+
+Why do we need to know this?
+-Binary Heaps are used to implement Priority Queues, which are very commonly used data structures.
+-They are also used quite a bit, with graph traversal algorithms.
+
+
+

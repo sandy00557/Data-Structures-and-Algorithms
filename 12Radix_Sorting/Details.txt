@@ -1,0 +1,48 @@
+Radix sort is a special sorting algorithm that works on lists of numbers.
+
+Radix sort will only work with numbers.
+
+It never makes comparisons between elements.
+
+It exploits the fact that information about the size of a number is encoded in the number of digits
+
+More digits means a bigger number.
+
+
+
+Radix Sort rough logic:
+[3221,1,10,9680,577,9420,7,5622,4793,2030,3138,82,2599,743,4127]
+
+last digit- 3221(1 is the last digit)
+Step 1: Check with the last digits 
+0-10,9680,9420,2030
+1-1,3221
+2-5622,82
+3-4793,743 
+7-577,7,4127 
+8-3138 
+9-2599
+
+
+
+Step 2: now restore them in the order we get 
+10,9680,9420,2030,1,3221,5622,82,4793,743,577,7,4127,3138,2599
+
+
+second last digit-2030(3 is the second last digit)
+Step 3:Check with the second last digit 
+0-1,7(because 1 and 7 has no other digits so 07 is also equal to 7)
+1-10
+2-9420,3221,5622,4127
+3-2030,3138
+4-743
+7-577
+8-9680,82
+9-4793,2599
+
+Step 4:now restore them in the order we get 
+1,7,10,9420,3221,5622,4127,2030,3138,743,577,9680,82,4793,2599
+
+Step 5: Check with the third last digit 
+
+

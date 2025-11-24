@@ -1,0 +1,17 @@
+Builds up the sort by gradually creating a larger left half which is always sorted.
+
+3,44,38,5,47,15 
+Step 1:
+-we take 44 and compare with 3. 44 is greater so no change.
+-Now take 38 out. And compare it with the left most items. As 38 is lesser than 44 and greater than 3 we fit it in between.Now:[3,38,44,5,47,15]
+-Now take 5 and compare it with left most elements and fit it between 3 and 38. Now [3,5,38,44,47,15]
+-likewise it goes on....
+
+
+Psuedocode:
+-Start by picking the second element in the array.
+-Now compare the second element with the one before it and swap if necessary.
+-Continue to the next element and if it is in the incorrect order, iterate through the sorted portion(i.e left side) to place the element in the correct place.
+-Repeat until the array is sorted.
+
+

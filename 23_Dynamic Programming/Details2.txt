@@ -1,0 +1,8 @@
+                       fib(7)
+                    /           \
+                fib(6)          fib(5)
+                /    \           /     \
+             fib(5)  fib(4)     fib(4)  fib(3)
+
+Here we are doing fib(4) two times which is the wasted memory and increases the time complexity.
+for that we should do memoization.(What if we could remember fib(4) if done once)

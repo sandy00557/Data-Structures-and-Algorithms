@@ -1,0 +1,20 @@
+Big O of Singly Linked Lists 
+
+Insertion:
+If we insert at first then just move it as this.head and increase the length by 1.
+If we insert at last then just move it to this.tail and increase the length by 1.
+So It is O(1).
+But for array if we insert new values we should change all the indexes.
+
+
+Removal:
+Remove from first-If we remove from the first then it is easy and O(1). So we can just move the head to the old head.next and remove the element.
+Remove from last - If we remove from last we need to find the previous value and make it as new tail. for that we need to iterate from the first and find. So it will be O(n).
+
+
+Searching:O(n)
+
+Access:O(n)
+
+Summary: In insertion and deletion Singly Linked List is best compared to arrays. 
+But for Searching and Accessing arrays is best compared to Singly Linked List.

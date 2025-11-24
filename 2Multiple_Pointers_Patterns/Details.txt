@@ -1,0 +1,4 @@
+Creating a pointer or values that corresponds to an index or position and move towards 
+the beginning, end or middle based on certain conditions.
+
+Very efficient for solving problems with minimal space complexity as well.

@@ -1,0 +1,47 @@
+Which sorting is best in selection sort,insertion sort and bubble sort?
+-If the data is almost sorted then we can go on with Bubble sort which 
+-Same for insertion sort it works well with most sorted array.
+-But Selection sort doesn't perform well 
+
+-Insertion sort works well when we add the data continuously.
+
+
+
+-The sorting algorithms like bubble,insertion and selection don't scale well on big array of elements.
+-Try out bubble sort on an array of 10000 elements, it will take quite some time.
+
+
+-For Eg if we have 100000 items and apply bubble sort it will take around 20 seconds to sort and give the values. But mergeSort will take only around 2 to 3 seconds.
+
+
+-There is a family of sorting algorithms that can improve time complexity from O(n^2) to O(n log n);
+
+
+Average time complexity of Sorting:
+Bubble Sort - O(n^2)
+Insertion Sort - O(n^2)
+Selection Sort - O(n^2)
+Quick Sort - O(n log(n))
+Merge Sort - O(n log(n))
+
+
+
+
+Need an ordered list with fast inserts/removals at the beginning and end?
+Use a linked list.
+
+
+Dom and JavaScript - Manipulated and interacted with tree.
+
+
+Working with a Google map based and want to find the nearest gas station?
+Use a graph
+
+
+Web Scraping nested HTML(writing some sort of app that is scraping data from, ?
+Use graph 
+
+Need to write a scheduler(an app that has tasks that are scheduled and you need to find what's the highest priority task?
+Use a binary heap 
+
+

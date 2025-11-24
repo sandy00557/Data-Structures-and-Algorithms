@@ -1,0 +1,22 @@
+What is a Stack?
+(they all is a data collection. Only rule is it's a collection of data and it needs to abide by a LIFO principle last in first out)
+-The last element added to the stack will be the first element removed from the stack.
+
+How it is used?
+Think about a stack of plates. As you take up the last thing(or the topmost thing) is what gets removed first.
+
+
+
+last                         first 
+ 10   <-   2    <-   22    <-  7
+
+-10 is added at the last. It will get removed first.
+
+
+-Push and pop generally works like a stack.
+where the push adds in the last and pop removes from the last.
+follows last in last out principle
+
+-Unshift and pop also follows the stack but not efficient for arrays.
+where if we unshift we have to change all the indices as unshift adds at the beginning of the array.
+
